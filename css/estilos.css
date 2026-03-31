@@ -1,0 +1,103 @@
+/* estilos.css - Estilos personalizados para SGCR */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root{
+  --primary: #0d6efd;
+  --dark: #343a40;
+  --light-bg: #f8f9fa;
+  --card-bg: #ffffff;
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Navbar tweaks */
+.navbar-brand img{
+  border-radius: 6px;
+}
+.navbar-nav .nav-link{
+  margin-left: 0.5rem;
+}
+
+/* Hero */
+.header-hero{
+  background: linear-gradient(90deg, rgba(13,110,253,0.9), rgba(3,105,161,0.9)),
+              url('../img/fondo.jpg') center/cover no-repeat;
+  color: #fff;
+  padding: 6rem 0;
+  text-align: center;
+}
+.header-hero .lead{
+  color: rgba(255,255,255,0.9);
+}
+
+/* Cards */
+.card{
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.card img{
+  height: 180px;
+  object-fit: cover;
+}
+.card .card-body{
+  padding: 1.25rem;
+}
+.card:hover{
+  transform: translateY(-6px);
+  transition: all 0.28s ease;
+  box-shadow: 0 12px 28px rgba(13,110,253,0.08);
+}
+
+/* Forms */
+form.p-4{
+  padding: 1.5rem !important;
+}
+
+/* Table */
+.table-primary th{
+  background: linear-gradient(90deg, var(--primary), #084298);
+  color: #fff;
+}
+.table-responsive{
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Footer */
+footer{
+  background: linear-gradient(90deg, #06295b, #0d6efd);
+  color: #fff;
+  padding: 1.25rem 0;
+}
+
+/* Utilities */
+.text-muted {
+  color: #6c757d !important;
+}
+.center {
+  text-align: center;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767px){
+  .header-hero{
+    padding: 4rem 1rem;
+  }
+  .card img{
+    height: 140px;
+  }
+}

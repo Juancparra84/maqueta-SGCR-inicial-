@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pagos - SGCR</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="img/logo.png" width="55%"></a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menuP"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menuP">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="residentes.html">Residentes</a></li>
+          <li class="nav-item"><a class="nav-link active" href="pagos.html">Pagos</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservas.html">Reservas</a></li>
+          <li class="nav-item"><a class="nav-link" href="zonas.html">Zonas comunes</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h2 class="fw-bold mb-4">Registro de pagos</h2>
+
+    <form id="formPago" class="row g-3 mb-4">
+      <div class="col-md-4">
+        <label class="form-label">Apartamento</label>
+        <input id="pApartamento" class="form-control" required>
+      </div>
+      <div class="col-md-4">
+        <label class="form-label">Concepto</label>
+        <input id="pConcepto" class="form-control" required>
+      </div>
+      <div class="col-md-2">
+        <label class="form-label">Valor</label>
+        <input id="pValor" type="number" class="form-control" required>
+      </div>
+      <div class="col-md-2 d-flex align-items-end">
+        <button class="btn btn-primary w-100" type="submit">Registrar pago</button>
+      </div>
+    </form>
+
+    <div class="table-responsive">
+      <table class="table table-striped align-middle">
+        <thead class="table-primary">
+          <tr><th>Apto</th><th>Concepto</th><th>Valor</th><th>Fecha</th></tr>
+        </thead>
+        <tbody id="tablaPagos"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pagos.js"></script>
+</body>
+</html>
